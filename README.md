@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Rahul 👋
 
-<!--
-**trrahul/trrahul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build desktop and web applications, developer tools, and experimental software with **C#** and **.NET**.
 
-Here are some ideas to get you started:
+[![Website](https://img.shields.io/badge/rahultr.dev-Website-24292f?style=flat-square\&logo=googlechrome\&logoColor=white)](https://rahultr.dev)
+[![GitHub Stars](https://img.shields.io/github/stars/trrahul?affiliations=OWNER%2CCOLLABORATOR\&style=flat-square\&logo=github\&color=f0c040\&label=Stars)](https://github.com/trrahul)
+[![Followers](https://img.shields.io/github/followers/trrahul?style=flat-square\&color=58A6FF\&logo=github)](https://github.com/trrahul?tab=followers)
+![Profile Views](https://komarev.com/ghpvc/?username=trrahul\&style=flat-square\&color=555555)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+![Cross-platform UI](https://img.shields.io/badge/Cross_platform_UI-444?style=flat-square)
+![Developer Tooling](https://img.shields.io/badge/Developer_Tooling-444?style=flat-square)
+![Software Design](https://img.shields.io/badge/Software_Design-444?style=flat-square)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-444?style=flat-square)
+![Applied AI](https://img.shields.io/badge/Applied_AI-444?style=flat-square)
+
+## Technology
+
+**Desktop**
+
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
+![WPF](https://img.shields.io/badge/WPF-0078D4?style=flat-square\&logo=windows\&logoColor=white)
+![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?style=flat-square)
+![WinUI](https://img.shields.io/badge/WinUI-0078D4?style=flat-square\&logo=windows\&logoColor=white)
+![Tauri](https://img.shields.io/badge/Tauri-24C8DB?style=flat-square\&logo=tauri\&logoColor=white)
+
+**Backend & Web**
+
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square\&logo=react\&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
